@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# runtime data: database, generated media, uploads, encryption key
+data/
+
+# secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+
+# misc
+.DS_Store
+npm-debug.log*
+.vercel

@@ -1,0 +1,26 @@
+export const PROJECTS = {
+  en: {
+    eyebrow: 'PROJECTS',
+    title: 'My Projects',
+    subtitle: 'Every studio saves here: video briefs, 3D scenes, editor timelines and assistant briefs. Rename, duplicate, delete, and review the generation and export history of each.',
+    newProject: 'New project', search: 'Search projects…', all: 'All', kinds: { video: 'Video', image: 'Image', '3d': '3D', editor: 'Editor', assistant: 'Assistant', general: 'General' },
+    empty: 'No projects yet', emptyDesc: 'Create one here, or save your work from any studio — it will appear in this list.',
+    open: 'Open', history: 'History', rename: 'Rename', duplicate: 'Duplicate', delete: 'Delete project', deleteMsg: 'The project is deleted. Generated assets stay in your Asset Library.',
+    name: 'Project name', kind: 'Project type', create: 'Create project', renameTitle: 'Rename project', nameRequired: 'Enter a name',
+    historyTitle: 'Project history', generations: 'Generations', assets: 'Assets', exports: 'Export history', noHistory: 'No history yet — generate or export from the studio to build it.',
+    openStudio: 'Open in studio', exportHistory: 'Export history', exportEmpty: 'No exports yet — export a timeline from the Video Editor.',
+    size: 'Size', created: 'Created', status: 'Status', download: 'Download', duplicated: 'Project duplicated', deleted: 'Project deleted', saved: 'Project saved', items: '{n} items', filter: 'Filter',
+  },
+  ar: {
+    eyebrow: 'المشاريع',
+    title: 'مشاريعي',
+    subtitle: 'كل استوديو يحفظ هنا: ملخّصات الفيديو ومشاهد ثلاثية الأبعاد وخطوط المحرر وملخّصات المساعد. أعد التسمية وانسخ واحذف وراجع سجل التوليد والتصدير لكل مشروع.',
+    newProject: 'مشروع جديد', search: 'ابحث في المشاريع…', all: 'الكل', kinds: { video: 'فيديو', image: 'صور', '3d': 'ثلاثي الأبعاد', editor: 'محرر', assistant: 'مساعد', general: 'عام' },
+    empty: 'لا مشاريع بعد', emptyDesc: 'أنشئ مشروعاً هنا أو احفظ عملك من أي استوديو — سيظهر في هذه القائمة.',
+    open: 'فتح', history: 'السجل', rename: 'إعادة تسمية', duplicate: 'نسخ', delete: 'حذف المشروع', deleteMsg: 'يُحذف المشروع. تبقى الأصول المولّدة في مكتبة الأصول.',
+    name: 'اسم المشروع', kind: 'نوع المشروع', create: 'إنشاء مشروع', renameTitle: 'إعادة تسمية المشروع', nameRequired: 'أدخل اسماً',
+    historyTitle: 'سجل المشروع', generations: 'عمليات التوليد', assets: 'الأصول', exports: 'سجل التصدير', noHistory: 'لا سجل بعد — ولّد أو صدّر من الاستوديو لبنائه.',
+    openStudio: 'فتح في الاستوديو', exportHistory: 'سجل التصدير', exportEmpty: 'لا صادرات بعد — صدّر خطاً زمنياً من محرر الفيديو.',
+    size: 'الحجم', created: 'تاريخ الإنشاء', status: 'الحالة', download: 'تنزيل', duplicated: 'تم نسخ المشروع', deleted: 'تم حذف المشروع', saved: 'تم حفظ المشروع', items: '{n} عنصر', filter: 'تصفية',
+  },
+} as const;
